@@ -45,6 +45,4 @@ Assistente de IA que roda no próprio computador, consulta seus documentos e cit
 
 ## Contato
 
-Busco uma vaga de **desenvolvedor Java júnior** ou **estágio em back-end**, em Petrópolis, híbrida ou remota.
-
 [Fale comigo no LinkedIn](https://www.linkedin.com/in/jonathancs21/)
